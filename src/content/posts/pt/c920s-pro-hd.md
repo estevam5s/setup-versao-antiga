@@ -1,6 +1,6 @@
 ---
-title: C920s PRO HD
-description: Webcam
+title: Nespresso
+description: Cafeteira
 pubDate: 2024-01-22T04:03Z
 tags:
   - Desk

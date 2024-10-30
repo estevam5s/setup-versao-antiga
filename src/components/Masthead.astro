@@ -7,30 +7,17 @@ const t = useTranslate(locale);
 
 <section class="relative mb-6 h-80 flex justify-center items-center">
   <div class="absolute w-full h-full overflow-hidden">
-    <video
+    <img
+      src="https://github.com/estevam5s/estevam5s/blob/main/setup/setupCompleto.jpeg?raw=true"
+      alt="Descrição da imagem"
       class="absolute h-auto left-1/2 top-1/2 min-w-full min-h-full object-cover -translate-x-1/2 -translate-y-1/2 opacity-30"
-      poster="/uses/masthead-poster.png"
-      autoplay="autoplay"
-      muted="muted"
-      loop="loop"
-      playsinline
-    >
-      <source
-        src="https://www.dropbox.com/scl/fi/5otian88dprv73kuvquus/masthead.webm?rlkey=kgvvl4ieo5io9ehkzoh0buag4&raw=1"
-        type="video/webm; codecs=vp9"
-      />
-      <source
-        src="https://www.dropbox.com/scl/fi/u75y8ys1ufbcmcu5muto6/masthead.mp4?rlkey=zeel8cq1ztc1reu7d41agpt7e&raw=1"
-        type="video/mp4"
-      />
-    </video>
+    />
   </div>
   <div class="z-10 text-center px-8 drop-shadow-lg shadow-black">
     <div class="uppercase text-sm mb-4">{t("masthead.welcome")}</div>
     <div class="text-4xl font-fira-code font-medium">
       {t("masthead.welcomeTitle")}
-      <span class="text-purple-500">{t("masthead.welcomeTitle.highlight")}</span
-      >
+      <span class="text-purple-500">{t("masthead.welcomeTitle.highlight")}</span>
     </div>
   </div>
 </section>

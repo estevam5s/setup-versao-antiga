@@ -1,17 +1,19 @@
 ---
 title: Magic Keyboard
-description: Apple keyboard
+description: Apple Keyboard
 pubDate: 2024-01-14T15:03Z
 tags:
   - Computação
 heroImage: /uses/assets/magic-keyboard/magic-keyboard.jpeg
-videos:
-  - /uses/assets/magic-keyboard/magic-keyboard-write.mp4
+# videos:
+#   - /uses/assets/magic-keyboard/magic-keyboard-write.mp4
 ---
-After using mechanical keyboards for some time, I decided to try something quite different. I approached it with some apprehension, I confess, but I was pleasantly surprised by my experience. The Apple Magic Keyboard, aside from being more compact and giving a cleaner look to your workspace, provides excellent typing comfort. It features the Apple US layout, which, in my opinion, is the most ergonomic in their current lineup. Currently, it has become my primary keyboard for daily work, and since using it, I've felt more productive with less hand fatigue after extended hours of work.
+Apple Magic Keyboard is a true combination of elegance and efficiency, designed to deliver a superior typing experience. With an ultra-thin and minimalist design, it not only perfectly complements any setup, but also provides a modern touch to the work environment.
 
-![Magic Keyboard In Use](/uses/assets/magic-keyboard/magic-keyboard-in-use.jpeg)
+The low profile keys offer a satisfying tactile response, making typing more comfortable and accurate, whether for long writing sessions or for fast day-to-day tasks. The layout is intuitive and familiar to Mac users, making it easy to transition and adapt.
 
-English: Despite this, it has some drawbacks, such as the absence of the "ç" character due to its US layout. However, I managed to work around this by using a keyboard layout that considers dead keys. It's not the most efficient solution, but it hasn't been a major issue for me.
+One of the great advantages of Magic Keyboard is its wireless connectivity via Bluetooth, which eliminates cable clutter and allows for a clean and organized setup. With a long battery life, you can use the keyboard for weeks on a single charge, as well as being easy to recharge via Lightning port.
 
-You can listen to the typing sound of the Magic Keyboard below:
+The keyboard also comes with a set of function keys that allow quick access to media controls, screen brightness, and more, making it even more practical for everyday life. Whether you want to work, play, or browse, Apple Magic Keyboard is a trusted choice that combines style and functionality.
+
+<!-- Você pode acompanhar abaixo o som de digitação do Magic Keyboard: -->

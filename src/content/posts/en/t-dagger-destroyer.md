@@ -1,21 +1,19 @@
 ---
-title: T-Dagger Destroyer
-description: Gamer keyboard
+title: Keychron K2
+description: Mechanical keyboard
 pubDate: 2024-01-14T01:21Z
 tags:
   - Computação
 heroImage: /uses/assets/t-dagger-destroyer/t-dagger-destroyer.jpeg
-videos:
-  - /uses/assets/t-dagger-destroyer/t-dagger-destroyer-write.mp4
----
-Being an avid gamer, especially in competitive games, I've always had an interest in getting a mechanical keyboard. After some time, I found this one, which was a great cost-effective choice at the time. Over time, I discovered that aside from being great for gaming, mechanical keyboards also make typing much more comfortable. It turned out to be the perfect match for a peripheral useful for both leisure and work.
 
-Of course, at the time of purchase, I didn't pay attention to certain details due to my lack of knowledge on the subject. After a while, I realized that the numeric keypad on the side took up unnecessary space for me since I don't use it much in my daily tasks, and it makes the keyboard quite large. Another point is that this keyboard has Outemu clicky switches, known for being budget switches with a reputation for not performing well in the long run. The keycaps are made of ABS plastic, which is not the most durable, considering PBT plastic is more resistant.
+---
+
+As I am passionate about games, especially competitive ones, I have always had an interest in investing in a mechanical keyboard. It was then that I found the Keychron K2, which stood out for its excellent value for money. Over time, I realized that in addition to being perfect for gaming, the K2 provided a much more comfortable typing experience, making it an ideal peripheral for both leisure and work.
+
+One of the positive points of the K2 is its compact design, which eliminates the numeric keypad, saving space on the table. This is perfect for those who do not use this function much on a daily basis. In addition, Gateron switches (or others available) offer great durability and long-term performance, outperforming the low-cost switches I found on other keyboards.
 
 ![Teclado Cima](/uses/assets/t-dagger-destroyer/teclado-cima.jpeg)
 
-Certainly, not everything was negative. As mentioned, the product had an excellent cost-benefit ratio at the time, and this perception persists to this day. One notable advantage is the hot-swappable capability, allowing for the convenient exchange of switches. The issue associated with Outemu switches can be easily addressed with this feature.
+Despite some initial challenges, K2 proved to be an excellent choice. The possibility of being hot swappable is a big plus, allowing me to switch the switches easily, which is a solution for any wear and tear that may occur.
 
-Furthermore, I highlight the quality of the finish and keys, which remain remarkably well-crafted. The doubleshot keys, for instance, are an excellent addition, preventing wear due to constant use. The aluminum finish not only contributes to the aesthetics but also provides a more robust and durable keyboard structure.
-
-You can listen to the typing sound of the T-Dagger Destroyer with blue switches below:
+I also highlight the quality of the finish and the keys. The double-shot keys are a great addition, ensuring that wear is minimized, and the aluminum body not only improves aesthetics, but also makes the keyboard more robust and sturdy. The Keychron K2 is truly a worthwhile investment for those looking for performance and comfort.

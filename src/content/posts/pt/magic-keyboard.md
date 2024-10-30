@@ -5,13 +5,15 @@ pubDate: 2024-01-14T15:03Z
 tags:
   - Computação
 heroImage: /uses/assets/magic-keyboard/magic-keyboard.jpeg
-videos:
-  - /uses/assets/magic-keyboard/magic-keyboard-write.mp4
+# videos:
+#   - /uses/assets/magic-keyboard/magic-keyboard-write.mp4
 ---
-Depois de algum tempo utilizando teclados mecânicos resolvi experimentar uma proposta bem diferente, fui com certo receio confesso, mas me surpreendi muito positivamente em minha experiência. O Magic Keyboard da Apple além de ser bem mais compacto, deixando o seu ambiente de trabalho mais clean, tem um conforto ao digitar muito bom, além de trazer o layout US da apple que na minha opinião é o mais ergonômico dessa linha na atualidade. Atualmente para trabalhar no dia a dia ele tem sido meu teclado principal, e após começar a utilizá-lo tenho me sentido mais produtivo e com menos fadiga nas mãos após horas de trabalho.
+O Apple Magic Keyboard é uma verdadeira combinação de elegância e eficiência, projetado para oferecer uma experiência de digitação superior. Com um design ultrafino e minimalista, ele não só complementa perfeitamente qualquer setup, mas também proporciona um toque moderno ao ambiente de trabalho.
 
-![Magic Keyboard In Use](/uses/assets/magic-keyboard/magic-keyboard-in-use.jpeg)
+As teclas de perfil baixo oferecem uma resposta tátil satisfatória, tornando a digitação mais confortável e precisa, seja para longas sessões de escrita ou para tarefas rápidas do dia a dia. O layout é intuitivo e familiar para usuários de Mac, o que facilita a transição e a adaptação.
 
-Apesar disso ele possui alguns pontos negativos, como, por exemplo, a ausência de do “ç” devido ao fato do layout dele ser US, porém consegui contornar utilizando um layout de teclado que considera teclas mortas, não é o mais eficiente, mas não tem sido um grande problema para mim.
+Uma das grandes vantagens do Magic Keyboard é sua conectividade sem fio via Bluetooth, que elimina a desordem de cabos e permite uma configuração limpa e organizada. Com uma bateria de longa duração, você pode usar o teclado por semanas com uma única carga, além de ser fácil de recarregar via porta Lightning.
 
-Você pode acompanhar abaixo o som de digitação do Magic Keyboard:
+O teclado também vem com um conjunto de teclas de função que permitem acesso rápido a controles de mídia, brilho da tela e muito mais, tornando-o ainda mais prático para o dia a dia. Seja para trabalhar, jogar ou navegar, o Apple Magic Keyboard é uma escolha confiável que combina estilo e funcionalidade.
+
+<!-- Você pode acompanhar abaixo o som de digitação do Magic Keyboard: -->

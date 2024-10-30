@@ -6,7 +6,7 @@ import addClasses from "rehype-add-classes";
 
 // https://astro.build/config
 export default defineConfig({
-  site: "https://gildofj.github.io",
+  site: "https://estevam-portfolio.vercel.app",
   base: "/uses/",
   output: "static",
   integrations: [

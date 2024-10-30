@@ -1,19 +1,23 @@
 ---
-title: PCWARE IPMH510G
+title: Desktop Linux
 description: Desktop computer
 pubDate: 2024-01-11T22:26Z
 tags:
   - Computação
 heroImage: /uses/assets/pcware-ipmh510g/pcware-ipmh510g.jpeg
 ---
-Currently, I work as a full-stack developer, and often, I need to run multiple programs simultaneously or even run resource-intensive programs like Android Studio, which, by simulating devices for testing mobile code, puts a significant demand on the computer and its memory. With this in mind, and considering my leisure as well, I fulfilled a childhood dream of buying a famous Gaming PC.
+<!-- Atualmente atuo como desenvolvedor full-stack e muitas vezes é necessário que eu rode diversos programas ao mesmo tempo, ou até mesmo rode programas muito pesados como o Android Studio, por exemplo, que por simular devices para testar seu código mobile acaba exigindo bastante do computador e de sua memória. Tendo isso em vista, e pensando em meu lazer também, realizei um sonho de infância que foi comprar o famoso PC Gamer.
 
-I chose to get a powerful computer, albeit an entry-level one to reduce costs, but so far, it's serving me well for both professional use and my leisure moments, enjoying my favorite games. Not to mention, the biggest advantage of getting a desktop computer, among many other things that convinced me at the time of purchase, is the ease of upgrading it if necessary. As soon as I feel the need, I can easily swap out components.
+Optei por pegar um computador potente, porém de entrada para diminuir o custo, mas até o momento está servindo muito bem para o que preciso, tanto profissionalmente quanto para meus momentos de lazer aproveitando meus games favoritos. Sem contar que para mim a maior vantagem de pegar um computador de mesa, entre muitas outras coisas, que me convenceu na hora da compra é a facilidade de fazer um upgrade no mesmo caso necessário, assim que sentir a necessidade posso facilmente trocar os componentes.
 
-Certainly, not everything is perfect. Despite these advantages, there's the downside of losing the mobility that a laptop offers. However, since I currently work in a home office model and if needed, my company provides a laptop for work tasks, it hasn't been a problem for me.
+Com certeza nem tudo são flores, apesar dessas vantagens vem o ônus de perder a mobilidade que um notebook nos oferece, porém, como trabalho no modelo home office atualmente e caso necessite a empresa em que trabalho fornece um notebook para exercer as funções, não tem sido um problema para mim. -->
 
-If you're curious, I can provide the specifications of my PC below:
+<!-- Caso estejam curiosos informarei especificações de meu PC a seguir:
 
-![Especificaçoes PC](/uses/assets/pcware-ipmh510g/especificaçoes-pc.png)
+![Especificaçoes PC](/uses/assets/pcware-ipmh510g/especificaçoes-pc.png) -->
 
+I am a Systems Information student with a passion for technology and software development. Currently, I use both a notebook and a desktop to manage my projects and studies. My desktop, with its large storage capacity, allows me to keep all my files and projects organized and accessible, facilitating my workflow.
 
+I have experience in [list some programming languages, tools, or technologies you are proficient in], and I am always looking to learn more and enhance my skills. In my portfolio, you will find a selection of projects that reflect my dedication and creativity in the tech field.
+
+I am excited to explore new opportunities and contribute to challenging projects that make a difference.
